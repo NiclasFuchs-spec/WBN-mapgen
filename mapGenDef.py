@@ -12,7 +12,7 @@ import heapq
 import time # only used for logging
 
 # Version
-MapGenVersion =  0.2
+MapGenVersion =  1.0
 
 # Setting up Log File
 settingsPath = ".\\settings.txt"
