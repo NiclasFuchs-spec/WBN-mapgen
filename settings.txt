@@ -1,0 +1,31 @@
+## -------------------------
+## || WBN MapGen SETTINGS ||
+## -------------------------
+
+## MapGen requires: 
+## Pillow 13.0.0
+## Python 3.14.7
+## Other versions have not been tested, they may work
+
+## You can change the settings by modifiying the value in the bracket
+
+## ------{Debug}------
+DebugMode : [FALSE] # Boolean - Slows the Programm down by a good amount! 
+
+## ------{Seed}------
+Seed : [24893569] # int
+SeedAmount : [150] # int
+LevelOfDetail : [15] # int
+
+## ------{Image}------
+Width : [3340] # int
+Height : [2000] # int
+
+## ------{Colors}------
+Borders : [TRUE] # boolean
+LandColor : [234,234,234] # RGB as list of 3 Ints
+WaterColor : [42,81,91] # RGB as list of 3 Ints
+BorderColor : [0,0,0] # RGB as list of 3 Ints
+
+
+
